@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crypto Web App</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h1>Crypto Web App</h1>
+
+<h2>Encrypt File</h2>
+<form action="/encrypt" method="post" enctype="multipart/form-data">
+<label for="enc-file">Select file:</label>
+<input id="enc-file" type="file" name="file" required>
+
+<label for="enc-pass">Password (optional):</label>
+<input id="enc-pass" type="text" name="password" placeholder="Password (optional)">
+<button type="submit">Encrypt</button>
+</form>
+
+<h2>Decrypt File</h2>
+<form action="/decrypt" method="post" enctype="multipart/form-data">
+<label for="dec-file">File:</label>
+<input id="dec-file" type="file" name="file" required>
+
+<label for="dec-pass">Password (if used):</label>
+<input id="dec-pass" type="text" name="password" placeholder="Password (if used)">
+<button type="submit">Decrypt</button>
+</form>
+
+<h2>Sign File</h2>
+<form action="/sign" method="post" enctype="multipart/form-data">
+<label for="sign-file">File:</label>
+<input id="sign-file" type="file" name="file" required>
+<button type="submit">Sign</button>
+</form>
+
+<h2>Verify Signature</h2>
+<form action="/verify" method="post" enctype="multipart/form-data">
+
+<label for="verify-file">File:</label>
+<input id="verify-file" type="file" name="file" required>
+
+<label for="verify-signature">Signature:</label>
+<input id="verify-signature" type="file" name="signature" required>
+
+<button type="submit">Verify</button>
+</form>
+
+
+</body>
+</html>
+
